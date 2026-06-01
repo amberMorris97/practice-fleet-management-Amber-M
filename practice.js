@@ -30,9 +30,17 @@ class Vehicle {
 
 }
 
-let car = new Vehicle('Car', 'Volkswagen', 'Passat', '2017', '20,000');
-let truck = new Vehicle('Truck', 'Toyota', 'Rav 4', '2025', '15,382');
-let van = new Vehicle('Van', 'Honda', 'Odyssey', '2020');
+let car = new Vehicle('Car', 'Volkswagen', 'Passat', 2017, 20000);
+let truck = new Vehicle('Truck', 'Toyota', 'Rav 4', 2025, 15382);
+let van = new Vehicle('Van', 'Honda', 'Odyssey', 2020);
+
+console.log(car.getDetails());
+console.log(truck.getDetails());
+console.log(van.getDetails());
+
+car.drive(200);
+truck.drive(50);
+van.drive(75);
 
 console.log(car.getDetails());
 console.log(truck.getDetails());
